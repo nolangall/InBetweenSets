@@ -1,0 +1,22 @@
+== Logging sets ==
+  saved   Bench Press: 135 lb x 10     volume=1350
+  saved   Bench Press: 155 lb x 8      volume=1240
+  saved   Squat: 225 lb x 5            volume=1125
+  REJECTED (Squat, abc, 5): Weight must be a number
+
+== Recent sets (newest first, from SQLite) ==
+  Squat: 225 lb x 5
+  Bench Press: 155 lb x 8
+  Bench Press: 135 lb x 10
+
+== Rest timer (3 second demo) ==
+  remaining 0:03  progress 0%
+  remaining 0:02  progress 33%
+  remaining 0:01  progress 67%
+  >>> Rest over! Time for your next set.
+
+== Video feed ==
+  source: offline, 3 clips
+  - 15s by Sample clip: https://www.pexels.com/search/videos/workout/
+  - 12s by Sample clip: https://www.pexels.com/search/videos/gym/
+  - 20s by Sample clip: https://www.pexels.com/search/videos/fitness/
